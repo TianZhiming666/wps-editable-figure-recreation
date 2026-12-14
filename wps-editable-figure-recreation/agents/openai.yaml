@@ -1,0 +1,6 @@
+interface:
+  display_name: "Editable WPS Figure Recreation"
+  short_description: "Recreate scientific figures as editable WPS slides with audit"
+  default_prompt: "Use $wps-editable-figure-recreation to recreate the attached graphic as an editable WPS slide and run the required visual audit."
+policy:
+  allow_implicit_invocation: true

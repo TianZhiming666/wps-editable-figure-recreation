@@ -1,0 +1,10 @@
+{
+  "canvas": {"width_px": 640, "height_px": 360, "slide_width_pt": 640},
+  "objects": [
+    {"id": "card", "type": "rect", "x": 40, "y": 40, "w": 300, "h": 140, "fill": "F3F6FA", "stroke": "A9BBD0", "stroke_width_px": 2},
+    {"id": "label", "type": "text", "x": 65, "y": 78, "w": 245, "h": 60, "text": "Editable sample", "font_name": "Arial", "font_size_px": 26, "font_color": "17324D", "bold": true},
+    {"id": "red_probe", "type": "rect", "x": 400, "y": 55, "w": 60, "h": 60, "fill": "EE3344", "stroke": "EE3344"},
+    {"id": "blue_probe", "type": "rect", "x": 490, "y": 55, "w": 60, "h": 60, "fill": "3366EE", "stroke": "3366EE"},
+    {"id": "baseline", "type": "line", "x1": 40, "y1": 230, "x2": 550, "y2": 230, "stroke": "52657B", "stroke_width_px": 3}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "canvas": {"width_px": 640, "height_px": 360, "slide_width_pt": 640},
+  "edits": [
+    {"id": "red_probe", "x": 410, "fill": "D94758"},
+    {"id": "label", "text": "Editable revision", "font_size_px": 24}
+  ]
+}

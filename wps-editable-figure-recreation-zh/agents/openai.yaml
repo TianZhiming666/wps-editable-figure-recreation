@@ -1,0 +1,6 @@
+interface:
+  display_name: "WPS 可编辑图复刻（中文）"
+  short_description: "将科研图高保真复刻为可编辑 WPS 幻灯片并审计"
+  default_prompt: "使用 $wps-editable-figure-recreation-zh 将附件图复刻为可编辑 WPS 幻灯片，并自动完成导出与视觉审计。"
+policy:
+  allow_implicit_invocation: true
